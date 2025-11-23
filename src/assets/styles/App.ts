@@ -1,5 +1,7 @@
 import { Css } from "../../utils/Css";
 
+import colors from "./ColorScheme";
+
 Css.create
 (
 	{
@@ -10,9 +12,12 @@ Css.create
 
 			justifyContent: 'center',
 			alignItems: 'center',
-			
-			backgroundColor: '#000',
-		},
 
+			backgroundColor: colors.fonColor
+		},
+		text:
+		{
+			color: colors.textColor
+		}
 	}
 );
